@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-11-28",
+  "palavra": "aspirador portátil",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "19098205730",
+   "url": "https://shopee.com.br/product/1541348350/19098205730",
+   "nome": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de…",
+   "nome_curto": "Aspirador portátil Gaabor",
+   "preco": 148.5,
+   "preco_cheio": 359.0,
+   "desconto": 0.5863509749303621,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F19098205730",
+   "nota": 4.91,
+   "pop": 56489,
+   "beneficios": [
+    "Sucção forte de 16000Pa",
+    "Escova giratória de 90 graus",
+    "Tripla filtragem inteligente"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-11-27",
   "palavra": "mini processador",
   "metrica": "curtidas",
