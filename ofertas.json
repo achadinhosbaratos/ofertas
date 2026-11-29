@@ -2,6 +2,30 @@
  {
   "tipo": "promo",
   "data": "2026-11-28",
+  "palavra": "garrafa térmica",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "22098494289",
+   "url": "https://shopee.com.br/product/1224363395/22098494289",
+   "nome": "Belifou Garrafa Térmica Copo Boneca Rosa 1200ml Inox Com Tampa e Canudo Personalizado…",
+   "nome_curto": "Copo térmico de inox",
+   "preco": 49.99,
+   "preco_cheio": 99.99,
+   "desconto": 0.5000500050005,
+   "imagem": "https://cf.shopee.com.br/file/br-11134211-81z1k-mgnjl22wh6o097",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1224363395%2F22098494289",
+   "nota": 4.85,
+   "pop": 134389,
+   "beneficios": [
+    "Capacidade de 1200 ml",
+    "Mantém gelado até oito horas",
+    "Aço inox com parede dupla"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-11-28",
   "palavra": "aspirador portátil",
   "metrica": "curtidas",
   "produto": {
