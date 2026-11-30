@@ -2,6 +2,30 @@
  {
   "tipo": "promo",
   "data": "2026-11-29",
+  "palavra": "garrafa térmica",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "23999243395",
+   "url": "https://shopee.com.br/product/1224363395/23999243395",
+   "nome": "Belifou 600/800 Ml Glitter Garrafa Térmica Portátil De Com Isolamento Duplo Adequada…",
+   "nome_curto": "Garrafa térmica com glitter",
+   "preco": 38.42,
+   "preco_cheio": 93.98,
+   "desconto": 0.591189614811662,
+   "imagem": "https://cf.shopee.com.br/file/br-11134211-81z1k-mimt1ylif9jac8",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1224363395%2F23999243395",
+   "nota": 4.94,
+   "pop": 6881,
+   "beneficios": [
+    "Mantém gelado por 24 horas",
+    "Mantém quente por 12 horas",
+    "Sistema à prova de vazamentos"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-11-29",
   "palavra": "organizador de cozinha",
   "metrica": "curtidas",
   "produto": {
