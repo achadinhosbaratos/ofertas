@@ -1,6 +1,26 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-02",
+  "palavra": "aspirador portátil",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "58221410016",
+   "url": "https://shopee.com.br/product/1224363395/58221410016",
+   "nome": "Aspirador de Migalhas de Mesa Portátil Branco, Mini Limpador para Teclado, Escritório e…",
+   "nome_curto": "Aspirador portátil",
+   "preco": 44.78,
+   "preco_cheio": 109.0,
+   "desconto": 0.5891743119266055,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258t-mura5gx5zrpl6b",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1224363395%2F58221410016",
+   "nota": 5.0,
+   "pop": 34,
+   "beneficios": []
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-11-29",
   "palavra": "garrafa térmica",
   "metrica": "curtidas",
