@@ -1,6 +1,26 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-03",
+  "palavra": "garrafa térmica",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "19599773878",
+   "url": "https://shopee.com.br/product/1537828773/19599773878",
+   "nome": "CIVAGO Garrafa Térmica 560ml-1180ml Inox com Alça Quente & Frio Com Isolamento Térmico…",
+   "nome_curto": "Garrafa térmica",
+   "preco": 63.9,
+   "preco_cheio": 119.9,
+   "desconto": 0.4670558798999166,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mw56sg7lwqo2fb",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1537828773%2F19599773878",
+   "nota": 4.96,
+   "pop": 15715,
+   "beneficios": []
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-02",
   "palavra": "aspirador portátil",
   "metrica": "curtidas",
