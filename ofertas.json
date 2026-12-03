@@ -5,6 +5,30 @@
   "palavra": "garrafa térmica",
   "metrica": "curtidas",
   "produto": {
+   "id": "23993966717",
+   "url": "https://shopee.com.br/product/1224363395/23993966717",
+   "nome": "Belifou 1200ml/1.2L Com Tampa Garrafa Térmica Portátil De Aço Inoxidável E Canudo",
+   "nome_curto": "Garrafa térmica com canudo",
+   "preco": 46.3,
+   "preco_cheio": 122.39,
+   "desconto": 0.6217011193724977,
+   "imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-m9zihs3ttb95dd",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1224363395%2F23993966717",
+   "nota": 4.8,
+   "pop": 6327,
+   "beneficios": [
+    "Mantém frio por 24 horas",
+    "Capacidade grande de 1200ml",
+    "Tampa à prova de vazamentos"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-03",
+  "palavra": "garrafa térmica",
+  "metrica": "curtidas",
+  "produto": {
    "id": "19599773878",
    "url": "https://shopee.com.br/product/1537828773/19599773878",
    "nome": "CIVAGO Garrafa Térmica 560ml-1180ml Inox com Alça Quente & Frio Com Isolamento Térmico…",
