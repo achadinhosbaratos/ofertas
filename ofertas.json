@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-04",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "58252305408",
+   "url": "https://shopee.com.br/product/1573953914/58252305408",
+   "nome": "Caixa de Som portátil Inova Bluetooth 5.3 MD-12419 Portátil à Prova D'água IPX6,…",
+   "nome_curto": "Caixa de som portátil",
+   "preco": 74.99,
+   "preco_cheio": 199.0,
+   "desconto": 0.6231658291457287,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-ms6nptgefb47b7",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F58252305408",
+   "nota": 4.85,
+   "pop": 1269,
+   "beneficios": [
+    "Resistência à água IPX6",
+    "Bateria de até oito horas",
+    "Conexão Bluetooth 5.3 estável"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-03",
   "palavra": "garrafa térmica",
   "metrica": "curtidas",
