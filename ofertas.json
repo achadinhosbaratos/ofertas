@@ -2,6 +2,30 @@
  {
   "tipo": "promo",
   "data": "2026-12-05",
+  "palavra": "suporte celular",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "58262703495",
+   "url": "https://shopee.com.br/product/688225509/58262703495",
+   "nome": "Suporte Celular Moto Aço Reforçado Fixação Retrovisor Universal Articulado Preto LM Race",
+   "nome_curto": "Suporte celular para moto",
+   "preco": 18.9,
+   "preco_cheio": 59.9,
+   "desconto": 0.6844741235392321,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mv6hvco16c5de4",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F688225509%2F58262703495",
+   "nota": 4.86,
+   "pop": 112,
+   "beneficios": [
+    "Estrutura toda em aço",
+    "Fixação firme no retrovisor",
+    "Resistente a impactos e vibrações"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-05",
   "palavra": "mini processador",
   "metrica": "curtidas",
   "produto": {
