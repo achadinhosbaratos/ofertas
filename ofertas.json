@@ -2,6 +2,30 @@
  {
   "tipo": "promo",
   "data": "2026-12-05",
+  "palavra": "mini processador",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "58222425172",
+   "url": "https://shopee.com.br/product/1655406395/58222425172",
+   "nome": "Mini Processador de Alimentos 350ml BTOP Recarregável com 3 Lâminas e Batedor",
+   "nome_curto": "Mini processador de alimentos",
+   "preco": 33.99,
+   "preco_cheio": 99.0,
+   "desconto": 0.6566666666666666,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mv7neqc2ql8i42",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F58222425172",
+   "nota": 4.96,
+   "pop": 179,
+   "beneficios": [
+    "Tritura com três lâminas inox",
+    "Bateria recarregável via Type-C",
+    "Acompanha batedor de misturas leves"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-05",
   "palavra": "suporte celular",
   "metrica": "curtidas",
   "produto": {
