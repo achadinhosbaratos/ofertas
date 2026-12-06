@@ -1,6 +1,26 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-06",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "22492886363",
+   "url": "https://shopee.com.br/product/1155571749/22492886363",
+   "nome": "H'maston RS-20 Fone De Ouvido Bluetooth 5.4 Sem Fio Wireless In-ear Com Microfone 30 mah…",
+   "nome_curto": "Fone bluetooth",
+   "preco": 69.99,
+   "preco_cheio": 139.99,
+   "desconto": 0.5000357168369169,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzlk7xqb6is5db",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F22492886363",
+   "nota": 4.89,
+   "pop": 27307,
+   "beneficios": []
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-05",
   "palavra": "mini processador",
   "metrica": "curtidas",
