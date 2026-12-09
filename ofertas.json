@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-08",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "58253312563",
+   "url": "https://shopee.com.br/product/1573953914/58253312563",
+   "nome": "caixa de som bluetooth portátil Inova 5 cores com Pen drive USB Rádio FM e Cartão TF…",
+   "nome_curto": "Caixa de som Inova",
+   "preco": 79.9,
+   "preco_cheio": 199.0,
+   "desconto": 0.5984924623115577,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mji3xk2nkqva66",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F58253312563",
+   "nota": 4.95,
+   "pop": 5686,
+   "beneficios": [
+    "Resistência à prova d'água IP67",
+    "Bateria para até 5 horas",
+    "Conexão Bluetooth, USB e rádio"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-06",
   "palavra": "fone bluetooth",
   "metrica": "curtidas",
