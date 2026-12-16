@@ -5,6 +5,30 @@
   "palavra": "caixa de som bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "23896882236",
+   "url": "https://shopee.com.br/product/376716003/23896882236",
+   "nome": "Caixa De Som Bluetooth Boombox Amplificada Portatil / Petente",
+   "nome_curto": "Caixa de som subwoofer",
+   "preco": 111.38,
+   "preco_cheio": 179.99,
+   "desconto": 0.3811878437690983,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82600-mkjrjw43aygxd5",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F376716003%2F23896882236",
+   "nota": 4.81,
+   "pop": 848,
+   "beneficios": [
+    "Som limpo e sem ruídos",
+    "Subwoofer para batidas fortes",
+    "Conexão Bluetooth e cabo P2"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-16",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "23193415272",
    "url": "https://shopee.com.br/product/1155571749/23193415272",
    "nome": "H'maston H006 Caixa de Som com Bluetooth portátil sem fio",
@@ -1784,27 +1808,6 @@
    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F389340562%2F22633533715",
    "nota": 4.89,
    "pop": 182
-  }
- },
- {
-  "data": "2026-11-07",
-  "palavra": "mini processador",
-  "metrica": "curtidas",
-  "famoso": {
-   "nome": "Mini Processador Mondial Turbo Pratic MP-16-R Vermelho - 127V",
-   "preco": 159.9,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-muwzhh3arcw622",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1050213612%2F21197677047",
-   "nota": 4.88,
-   "pop": 2330
-  },
-  "barato": {
-   "nome": "Mini processador Amvox APR1001 Preto - 110V",
-   "preco": 98.9,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mv7lg4eilptz9f",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1050213612%2F18899498376",
-   "nota": 4.92,
-   "pop": 693
   }
  }
 ]
