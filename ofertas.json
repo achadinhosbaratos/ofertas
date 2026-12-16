@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-16",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "23193415272",
+   "url": "https://shopee.com.br/product/1155571749/23193415272",
+   "nome": "H'maston H006 Caixa de Som com Bluetooth portátil sem fio",
+   "nome_curto": "Caixa de som H'maston",
+   "preco": 59.99,
+   "preco_cheio": 100.0,
+   "desconto": 0.4001,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m17vkny5ez5fe6",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F23193415272",
+   "nota": 4.79,
+   "pop": 1434,
+   "beneficios": [
+    "Conexão Bluetooth e rádio FM",
+    "Bateria recarregável e portátil",
+    "Entrada USB e cartão SD"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-15",
   "palavra": "garrafa térmica",
   "metrica": "curtidas",
