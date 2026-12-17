@@ -5,6 +5,30 @@
   "palavra": "suporte celular",
   "metrica": "curtidas",
   "produto": {
+   "id": "23499274574",
+   "url": "https://shopee.com.br/product/412416348/23499274574",
+   "nome": "Suporte Para Celular Para Moto Delivery Com Anti-furto Facil Instalação Alta Qualidade…",
+   "nome_curto": "Suporte celular para moto",
+   "preco": 33.55,
+   "preco_cheio": 54.0,
+   "desconto": 0.37870370370370376,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820mf-mnbbkvbk7ojl1a",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F412416348%2F23499274574",
+   "nota": 4.74,
+   "pop": 239,
+   "beneficios": [
+    "Proteção anti-furto e anti-queda",
+    "Fácil ajuste com a mão",
+    "Fixação no retrovisor da moto"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-17",
+  "palavra": "suporte celular",
+  "metrica": "curtidas",
+  "produto": {
    "id": "21697921342",
    "url": "https://shopee.com.br/product/987100222/21697921342",
    "nome": "Suporte Celular Moto de Ferro Reforçado Universal Articulado Motoboy",
@@ -1793,27 +1817,6 @@
    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373745451%2F19197657344",
    "nota": 4.74,
    "pop": 577
-  }
- },
- {
-  "data": "2026-11-07",
-  "palavra": "mini processador",
-  "metrica": "curtidas",
-  "famoso": {
-   "nome": "Mini Processador Mondial Turbo Pratic 300W Vermelho 127V - MP-16-R",
-   "preco": 179.9,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra21-m4q2r2b52rdn15",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1296760327%2F23898101336",
-   "nota": 4.82,
-   "pop": 371
-  },
-  "barato": {
-   "nome": "Mini Processador de Alimentos 100W Inox Multilaser - CE076 110v",
-   "preco": 95.9,
-   "imagem": "https://cf.shopee.com.br/file/912ec44ebc59a4af8f6b9bf7aaf1dc2e",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F389315825%2F13041168149",
-   "nota": 5.0,
-   "pop": 317
   }
  }
 ]
