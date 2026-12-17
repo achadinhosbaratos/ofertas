@@ -5,6 +5,26 @@
   "palavra": "suporte celular",
   "metrica": "curtidas",
   "produto": {
+   "id": "22633533715",
+   "url": "https://shopee.com.br/product/389340562/22633533715",
+   "nome": "Suporte Celular Motocicleta Com Carregador Universal Usb",
+   "nome_curto": "Suporte celular",
+   "preco": 32.9,
+   "preco_cheio": 86.25,
+   "desconto": 0.6185507246376811,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-23030-3vephh55urov08",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F389340562%2F22633533715",
+   "nota": 4.88,
+   "pop": 181,
+   "beneficios": []
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-17",
+  "palavra": "suporte celular",
+  "metrica": "curtidas",
+  "produto": {
    "id": "23499274574",
    "url": "https://shopee.com.br/product/412416348/23499274574",
    "nome": "Suporte Para Celular Para Moto Delivery Com Anti-furto Facil Instalação Alta Qualidade…",
@@ -1796,27 +1816,6 @@
    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1114645438%2F46757808282",
    "nota": 4.87,
    "pop": 5171
-  }
- },
- {
-  "data": "2026-11-07",
-  "palavra": "suporte celular",
-  "metrica": "curtidas",
-  "famoso": {
-   "nome": "Suporte  Celular Gps  Retrovisor com Regulagem Modelo Mottu",
-   "preco": 41.99,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rept-m2qvv1lf0fz5e8",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441066716%2F19697987235",
-   "nota": 4.65,
-   "pop": 55
-  },
-  "barato": {
-   "nome": "Suporte Celular Moto/bike Alumínio C/carregador Fix. Guidão LE-019",
-   "preco": 28.0,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltcu4ofc0irg53",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373745451%2F19197657344",
-   "nota": 4.74,
-   "pop": 577
   }
  }
 ]
