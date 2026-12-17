@@ -5,6 +5,30 @@
   "palavra": "caixa de som bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "22294973892",
+   "url": "https://shopee.com.br/product/1796368049/22294973892",
+   "nome": "Caixa de Som Portatil Bluetooth RGB LED Som Potente Melhor USB",
+   "nome_curto": "Caixa de som Bluetooth",
+   "preco": 45.28,
+   "preco_cheio": 69.66,
+   "desconto": 0.34998564455928793,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lf-mnhakblbfdag43",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1796368049%2F22294973892",
+   "nota": 4.67,
+   "pop": 40,
+   "beneficios": [
+    "Som potente de qualidade",
+    "LED RGB com efeitos coloridos",
+    "Conexão Bluetooth e entrada USB"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-16",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "23896882236",
    "url": "https://shopee.com.br/product/376716003/23896882236",
    "nome": "Caixa De Som Bluetooth Boombox Amplificada Portatil / Petente",
@@ -1787,27 +1811,6 @@
    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1721810104%2F58206373525",
    "nota": 4.88,
    "pop": 694
-  }
- },
- {
-  "data": "2026-11-07",
-  "palavra": "suporte celular",
-  "metrica": "curtidas",
-  "famoso": {
-   "nome": "Suporte Para Gps Celular Honda Nc 750x Nc750x   2016 a 2021 - Scam",
-   "preco": 210.0,
-   "imagem": "https://cf.shopee.com.br/file/28067915b3efabf2d43c65822e94b5c9",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F395894761%2F10460376013",
-   "nota": 4.96,
-   "pop": 62
-  },
-  "barato": {
-   "nome": "Suporte Celular Motocicleta Com Carregador Universal Usb",
-   "preco": 32.9,
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-23030-3vephh55urov08",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F389340562%2F22633533715",
-   "nota": 4.89,
-   "pop": 182
   }
  }
 ]
