@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-17",
+  "palavra": "suporte celular",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "21697921342",
+   "url": "https://shopee.com.br/product/987100222/21697921342",
+   "nome": "Suporte Celular Moto de Ferro Reforçado Universal Articulado Motoboy",
+   "nome_curto": "Suporte celular para moto",
+   "preco": 30.75,
+   "preco_cheio": 49.2,
+   "desconto": 0.375,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mpnovczpfz0i3b",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F987100222%2F21697921342",
+   "nota": 4.76,
+   "pop": 1375,
+   "beneficios": [
+    "Fixação no retrovisor da moto",
+    "Proteção anti queda e furto",
+    "Ajustável com porca borboleta"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-16",
   "palavra": "caixa de som bluetooth",
   "metrica": "curtidas",
@@ -1790,27 +1814,6 @@
    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F389315825%2F13041168149",
    "nota": 5.0,
    "pop": 317
-  }
- },
- {
-  "data": "2026-11-07",
-  "palavra": "kit facas cozinha",
-  "metrica": "curtidas",
-  "famoso": {
-   "nome": "Lumai Afiador Facas 3 em 1 Phoenix Amolador Manual Tungstênio Cerâmica Ventosa Tesoura…",
-   "preco": 59.9,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf8p11fa2j9hf5",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F304278646%2F40522320032",
-   "nota": 4.98,
-   "pop": 1369
-  },
-  "barato": {
-   "nome": "Afiador de Facas Portátil Multifuncional em Aço Inoxidável para Cozinha e Uso Doméstico…",
-   "preco": 12.99,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muua3v2nj2td52",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1721810104%2F58206373525",
-   "nota": 4.88,
-   "pop": 694
   }
  }
 ]
