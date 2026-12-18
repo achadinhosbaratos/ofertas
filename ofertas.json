@@ -2,6 +2,30 @@
  {
   "tipo": "promo",
   "data": "2026-12-18",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "23297467478",
+   "url": "https://shopee.com.br/product/1155571749/23297467478",
+   "nome": "H'maston RS-61 Fone De Ouvido Bluetooth Sem Fio Gamer Com Led E Som De Espa",
+   "nome_curto": "Fone de ouvido gamer",
+   "preco": 129.99,
+   "preco_cheio": 310.0,
+   "desconto": 0.5806774193548387,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-luiqa35ids2t1d",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F23297467478",
+   "nota": 4.88,
+   "pop": 4888,
+   "beneficios": [
+    "Bluetooth de baixa latência",
+    "Som surround 360 graus",
+    "Redução de ruído nas chamadas"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-18",
   "palavra": "garrafa térmica",
   "metrica": "curtidas",
   "produto": {
@@ -1806,24 +1830,6 @@
    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1013839557%2F22994682871",
    "nota": 4.96,
    "pop": 22183,
-   "beneficios": []
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-07",
-  "palavra": "suporte celular",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Suporte Para Celular Para Moto Com Anti-furto Facil Instalação Alta Qualidade Universal",
-   "nome_curto": "Suporte celular",
-   "preco": 33.5,
-   "preco_cheio": 52.0,
-   "desconto": 0.3557692307692307,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820la-mnbbko2iw5xha0",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F412416348%2F23399299577",
-   "nota": 4.73,
-   "pop": 37,
    "beneficios": []
   }
  }
