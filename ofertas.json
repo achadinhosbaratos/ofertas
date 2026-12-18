@@ -2,6 +2,30 @@
  {
   "tipo": "promo",
   "data": "2026-12-18",
+  "palavra": "garrafa térmica",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "22727280014",
+   "url": "https://shopee.com.br/product/511410160/22727280014",
+   "nome": "Garrafa Água Squeeze 500ml Térmica Inox Colorida Academia Escola",
+   "nome_curto": "Garrafa térmica de inox",
+   "preco": 29.97,
+   "preco_cheio": 89.9,
+   "desconto": 0.6666295884315907,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lym7mk88zafpb0",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F511410160%2F22727280014",
+   "nota": 4.89,
+   "pop": 26830,
+   "beneficios": [
+    "Conserva de 8h a 12h",
+    "Cem por cento antivazamento",
+    "Não transpira por fora"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-18",
   "palavra": "fone bluetooth",
   "metrica": "curtidas",
   "produto": {
@@ -1800,24 +1824,6 @@
    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F412416348%2F23399299577",
    "nota": 4.73,
    "pop": 37,
-   "beneficios": []
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-07",
-  "palavra": "mini processador",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Mini Processador De Alimentos 160w 360ml Com Função Pulsar 2P Britânia",
-   "nome_curto": "Mini processador",
-   "preco": 139.99,
-   "preco_cheio": 189.99,
-   "desconto": 0.26317174588136216,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mlc27toje879d3",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1042011939%2F56556656269",
-   "nota": 4.94,
-   "pop": 309,
    "beneficios": []
   }
  }
