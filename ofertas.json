@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-18",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "20497677095",
+   "url": "https://shopee.com.br/product/992612253/20497677095",
+   "nome": "Astgn X Basike Original sem fio anti-ruído fone de ouvido bluetooth efeito de som de…",
+   "nome_curto": "Headphone Bluetooth sem fio",
+   "preco": 149.99,
+   "preco_cheio": 250.0,
+   "desconto": 0.40003999999999995,
+   "imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-lzfvitckspid55",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F992612253%2F20497677095",
+   "nota": 4.91,
+   "pop": 32796,
+   "beneficios": [
+    "Cancelamento ativo de ruído",
+    "Bateria de até 30 horas",
+    "Design dobrável e confortável"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-17",
   "palavra": "suporte celular",
   "metrica": "curtidas",
@@ -1795,27 +1819,6 @@
    "nota": 4.94,
    "pop": 309,
    "beneficios": []
-  }
- },
- {
-  "data": "2026-11-07",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "famoso": {
-   "nome": "Astgn X Basike Fones de Ouvido Clip-on, Bluetooth 5.4, Cancelamento de Ruído ENC com…",
-   "preco": 177.99,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdk222migud5de",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F992612253%2F42061842741",
-   "nota": 4.9,
-   "pop": 33073
-  },
-  "barato": {
-   "nome": "Os fones de ouvido Bluetooth de modo duplo BETTDOW oferecem qualidade de som nítida,…",
-   "preco": 89.0,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mt4xc0a1mg3q9f",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1114645438%2F46757808282",
-   "nota": 4.87,
-   "pop": 5171
   }
  }
 ]
