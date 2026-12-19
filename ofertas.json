@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-19",
+  "palavra": "garrafa térmica",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "22991222850",
+   "url": "https://shopee.com.br/product/534109767/22991222850",
+   "nome": "MODUS Garrafa Térmica de Viagem Inox 1700ml Água Com Canudo",
+   "nome_curto": "Garrafa térmica com canudo",
+   "preco": 99.99,
+   "preco_cheio": 299.0,
+   "desconto": 0.6655852842809364,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkeqfpsez28382",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F22991222850",
+   "nota": 4.96,
+   "pop": 22697,
+   "beneficios": [
+    "Capacidade de 1700 ml",
+    "Tampa com trava antivazamento",
+    "Isolamento a vácuo em inox"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-18",
   "palavra": "fone bluetooth",
   "metrica": "curtidas",
@@ -1812,24 +1836,6 @@
    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1371911195%2F23298130852",
    "nota": 4.88,
    "pop": 3923,
-   "beneficios": []
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-07",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Fone de Ouvido Bluetooth 5.3 Sem Fio TWS Touch Intra-Auricular com Estojo Branco Sonorus…",
-   "nome_curto": "Fone bluetooth",
-   "preco": 159.9,
-   "preco_cheio": 249.9,
-   "desconto": 0.36014405762304924,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgzbz9oy9r7kaa",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1013839557%2F22994682871",
-   "nota": 4.96,
-   "pop": 22183,
    "beneficios": []
   }
  }
