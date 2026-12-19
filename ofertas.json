@@ -5,6 +5,30 @@
   "palavra": "garrafa térmica",
   "metrica": "curtidas",
   "produto": {
+   "id": "49107980535",
+   "url": "https://shopee.com.br/product/534109767/49107980535",
+   "nome": "MODUS Garrafa Térmica Esportes De Aço Inoxidável 750ml Com Alça Paracord",
+   "nome_curto": "Garrafa Térmica MODUS",
+   "preco": 49.99,
+   "preco_cheio": 179.98,
+   "desconto": 0.7222469163240359,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mo6p67v5pdz670",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F49107980535",
+   "nota": 4.95,
+   "pop": 5575,
+   "beneficios": [
+    "Conserva o gelo por 24h",
+    "Alça de paracord prática",
+    "Capa antiderrapante e sem BPA"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-19",
+  "palavra": "garrafa térmica",
+  "metrica": "curtidas",
+  "produto": {
    "id": "22991222850",
    "url": "https://shopee.com.br/product/534109767/22991222850",
    "nome": "MODUS Garrafa Térmica de Viagem Inox 1700ml Água Com Canudo",
@@ -1818,24 +1842,6 @@
    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811879342%2F22794193064",
    "nota": 4.97,
    "pop": 82153,
-   "beneficios": []
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-07",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Basike Fone De Ouvido Bluetooth Sem Fio, bluetooth earphone original, fone de ouvido…",
-   "nome_curto": "Fone bluetooth",
-   "preco": 183.58,
-   "preco_cheio": 289.0,
-   "desconto": 0.3647750865051903,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8bt3q5krwnl03",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1371911195%2F23298130852",
-   "nota": 4.88,
-   "pop": 3923,
    "beneficios": []
   }
  }
