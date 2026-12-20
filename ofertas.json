@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-20",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "49460373705",
+   "url": "https://shopee.com.br/product/1114645438/49460373705",
+   "nome": "Caixa de som Bluetooth BETTDOW estilo Marshall 5.3, conexão sem fio Bluetooth, suporta…",
+   "nome_curto": "Caixa de som Bluetooth",
+   "preco": 79.0,
+   "preco_cheio": 200.0,
+   "desconto": 0.605,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822xp-mo55nob7r400eb",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1114645438%2F49460373705",
+   "nota": 4.86,
+   "pop": 2444,
+   "beneficios": [
+    "Conexão Bluetooth 5.3 rápida",
+    "Graves profundos e potentes",
+    "Atende chamadas no viva-voz"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-19",
   "palavra": "garrafa térmica",
   "metrica": "curtidas",
@@ -1831,24 +1855,6 @@
     "Resistência a suor e chuva",
     "Bateria de longa duração"
    ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-07",
-  "palavra": "aspirador portátil",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Aspirador de Pó Vertical 2 em 1 Portátil Elgin 1500W Preto",
-   "nome_curto": "Aspirador portátil",
-   "preco": 130.49,
-   "preco_cheio": 279.99,
-   "desconto": 0.5339476409871782,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mptg49fmthj5b9",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F342086228%2F55612003632",
-   "nota": 4.91,
-   "pop": 3927,
-   "beneficios": []
   }
  }
 ]
