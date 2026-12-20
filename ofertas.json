@@ -5,6 +5,30 @@
   "palavra": "caixa de som bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "56407281995",
+   "url": "https://shopee.com.br/product/328179142/56407281995",
+   "nome": "Caixa De Som Bluetooth TWS Resistente Água Portátil Com Alça Radio Fm P2 MP3 USB SD…",
+   "nome_curto": "Caixa de som Bluetooth",
+   "preco": 69.9,
+   "preco_cheio": 225.53,
+   "desconto": 0.6900634061987319,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mlwc1xnxlddz4b",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328179142%2F56407281995",
+   "nota": 5.0,
+   "pop": 38,
+   "beneficios": [
+    "Portátil com alça tira colo",
+    "Resistente à água",
+    "Conexão Bluetooth e rádio FM"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-20",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "46421942656",
    "url": "https://shopee.com.br/product/1232299933/46421942656",
    "nome": "Caixa de Som Bluetooth Tomate MTS-3011 16W Soundbar RGB Rádio FM USB TF AUX",
@@ -1834,28 +1858,6 @@
     "Modelo dois em um",
     "Filtro HEPA lavável",
     "Uso vertical e portátil"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-07",
-  "palavra": "air fryer",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Air Fryer Forno 25L French Door Mondial Preto/Inox 2000W - AFDO-25L-FD",
-   "nome_curto": "Air Fryer Forno Mondial",
-   "preco": 1090.0,
-   "preco_cheio": 1999.9,
-   "desconto": 0.45497274863743187,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825av-mfy44n45ywwafe",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1062544851%2F58201181466",
-   "nota": 4.96,
-   "pop": 33005,
-   "beneficios": [
-    "Divisória Dualzone removível",
-    "Função sincronizar preparos",
-    "Painel touch com 10 funções"
    ]
   }
  }
