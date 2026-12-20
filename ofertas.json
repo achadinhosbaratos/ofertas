@@ -5,6 +5,30 @@
   "palavra": "caixa de som bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "46421942656",
+   "url": "https://shopee.com.br/product/1232299933/46421942656",
+   "nome": "Caixa de Som Bluetooth Tomate MTS-3011 16W Soundbar RGB Rádio FM USB TF AUX",
+   "nome_curto": "Caixa de som soundbar",
+   "preco": 99.99,
+   "preco_cheio": 290.0,
+   "desconto": 0.6552068965517241,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mvqi5grmx69u69",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1232299933%2F46421942656",
+   "nota": 5.0,
+   "pop": 67,
+   "beneficios": [
+    "Potência de dezesseis watts",
+    "Iluminação colorida RGB",
+    "Conexão Bluetooth e rádio FM"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-20",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "49460373705",
    "url": "https://shopee.com.br/product/1114645438/49460373705",
    "nome": "Caixa de som Bluetooth BETTDOW estilo Marshall 5.3, conexão sem fio Bluetooth, suporta…",
@@ -1832,28 +1856,6 @@
     "Divisória Dualzone removível",
     "Função sincronizar preparos",
     "Painel touch com 10 funções"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-07",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "INOVA Fones De Ouvido Sem Fio Pendurados Sem Fio Mini Bluetooth Handsfree Estéreo À…",
-   "nome_curto": "Fone Bluetooth INOVA",
-   "preco": 79.9,
-   "preco_cheio": 149.0,
-   "desconto": 0.46375838926174495,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi5n4cudxj423a",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F23794736962",
-   "nota": 4.93,
-   "pop": 3375,
-   "beneficios": [
-    "Design ergonômico de gancho",
-    "Resistência a suor e chuva",
-    "Bateria de longa duração"
    ]
   }
  }
