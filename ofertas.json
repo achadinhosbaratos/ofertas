@@ -5,6 +5,30 @@
   "palavra": "suporte celular",
   "metrica": "curtidas",
   "produto": {
+   "id": "23093171675",
+   "url": "https://shopee.com.br/product/376716003/23093171675",
+   "nome": "Suporte Celular Moto/bike Alumínio C/carregador Fix. Guidão",
+   "nome_curto": "Suporte celular com carregador",
+   "preco": 28.0,
+   "preco_cheio": 63.7,
+   "desconto": 0.5604395604395604,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwr-lyb3t0sw801492",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F376716003%2F23093171675",
+   "nota": 4.93,
+   "pop": 90,
+   "beneficios": [
+    "Carregador USB integrado",
+    "Feito em liga de alumínio",
+    "Ajustável em 360 graus"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-21",
+  "palavra": "suporte celular",
+  "metrica": "curtidas",
+  "produto": {
    "id": "41228049796",
    "url": "https://shopee.com.br/product/1569145166/41228049796",
    "nome": "Suporte De Celular De Liga De Alumínio Moto E Bike Giratório Com Carregador",
@@ -1838,28 +1862,6 @@
     "Cesto antiaderente fácil de limpar",
     "Alta potência de 1500W",
     "Pouquíssimo ou nenhum óleo"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-08",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Astgn X Basike Original sem fio anti-ruído fone de ouvido bluetooth efeito de som de…",
-   "nome_curto": "Headphone Sem Fio Basike",
-   "preco": 169.99,
-   "preco_cheio": 250.0,
-   "desconto": 0.32004,
-   "imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-lzfvitckspid55",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F992612253%2F20497677095",
-   "nota": 4.91,
-   "pop": 31432,
-   "beneficios": [
-    "Cancelamento de ruído ANC",
-    "Bateria de 30 horas",
-    "Design leve e dobrável"
    ]
   }
  }
