@@ -5,6 +5,30 @@
   "palavra": "fone bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "23293639304",
+   "url": "https://shopee.com.br/product/1371911195/23293639304",
+   "nome": "Basike fone sem fio bluetooth, fone de ouvido original melhor bluetooth Para…",
+   "nome_curto": "Fone bluetooth Basike",
+   "preco": 141.0,
+   "preco_cheio": 263.0,
+   "desconto": 0.4638783269961977,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mtqbhf47gnwg78",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1371911195%2F23293639304",
+   "nota": 4.94,
+   "pop": 9242,
+   "beneficios": [
+    "Bateria de até oito horas",
+    "Alcance de até quinze metros",
+    "Compatível com Samsung e iPhone"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-22",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "22297388084",
    "url": "https://shopee.com.br/product/1155571749/22297388084",
    "nome": "H'maston RS-15 Fone De Ouvido Bluetooth 5.3 TWS Sem Fio com Microfone e Alto-Falantes de…",
@@ -1840,28 +1864,6 @@
     "Substitui vassoura e pano",
     "Refil lavável na máquina",
     "Rodo giratório 360 graus"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-09",
-  "palavra": "caixa de som bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Caixa de Som Alto Falante Bluetooth 5W LED IDALI LIFE Portátil Som Potente",
-   "nome_curto": "Caixa de som LED",
-   "preco": 44.99,
-   "preco_cheio": 119.99,
-   "desconto": 0.6250520876739728,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mpu01jgoo7i8dd",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1175743084%2F58207536481",
-   "nota": 4.89,
-   "pop": 716,
-   "beneficios": [
-    "Potência de cinco watts",
-    "Iluminação LED dinâmica",
-    "Conexão Bluetooth rápida"
    ]
   }
  }
