@@ -2,6 +2,26 @@
  {
   "tipo": "promo",
   "data": "2026-12-21",
+  "palavra": "mini processador",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "54011116735",
+   "url": "https://shopee.com.br/product/1343318906/54011116735",
+   "nome": "Mini Processador Britânia 2p 160W Com Jarra 0,36L - 110V",
+   "nome_curto": "Mini processador",
+   "preco": 127.9,
+   "preco_cheio": 259.3,
+   "desconto": 0.5067489394523718,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-moodolcm32852a",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1343318906%2F54011116735",
+   "nota": 5.0,
+   "pop": 39,
+   "beneficios": []
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-21",
   "palavra": "suporte celular",
   "metrica": "curtidas",
   "produto": {
@@ -1840,28 +1860,6 @@
     "Aspira pó líquidos e objetos",
     "Filtro HEPA lavável",
     "Carregamento via USB"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-08",
-  "palavra": "air fryer",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Air Fryer Philco 4,4L Antiaderente Redstone 1500W PFR15PI",
-   "nome_curto": "Air Fryer Philco Redstone",
-   "preco": 243.9,
-   "preco_cheio": 349.9,
-   "desconto": 0.3029436981994855,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-mudia6o4imtk24",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811034337%2F21299208174",
-   "nota": 4.95,
-   "pop": 56580,
-   "beneficios": [
-    "Cesto antiaderente fácil de limpar",
-    "Alta potência de 1500W",
-    "Pouquíssimo ou nenhum óleo"
    ]
   }
  }
