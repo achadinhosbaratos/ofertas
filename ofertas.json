@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-22",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "22297388084",
+   "url": "https://shopee.com.br/product/1155571749/22297388084",
+   "nome": "H'maston RS-15 Fone De Ouvido Bluetooth 5.3 TWS Sem Fio com Microfone e Alto-Falantes de…",
+   "nome_curto": "Fone Bluetooth H'maston RS-15",
+   "preco": 55.99,
+   "preco_cheio": 129.99,
+   "desconto": 0.5692745595815063,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwfej69h0mfm0b",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F22297388084",
+   "nota": 4.9,
+   "pop": 12477,
+   "beneficios": [
+    "Bateria de até 30 horas",
+    "Conexão automática ao abrir",
+    "Controle de toque preciso"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-21",
   "palavra": "mini processador",
   "metrica": "curtidas",
@@ -1838,28 +1862,6 @@
     "Potência de cinco watts",
     "Iluminação LED dinâmica",
     "Conexão Bluetooth rápida"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-08",
-  "palavra": "aspirador portátil",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Aspirador De Pó, Água e Objetos Sem Fio Portátil Turbo Potente Artiko Aquadust Bivolt…",
-   "nome_curto": "Aspirador sem fio AquaDust",
-   "preco": 209.9,
-   "preco_cheio": 289.9,
-   "desconto": 0.2759572266298723,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqnmb7ouao7702",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F316869228%2F10628394428",
-   "nota": 4.89,
-   "pop": 7428,
-   "beneficios": [
-    "Aspira pó líquidos e objetos",
-    "Filtro HEPA lavável",
-    "Carregamento via USB"
    ]
   }
  }
