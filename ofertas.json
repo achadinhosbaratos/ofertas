@@ -5,6 +5,26 @@
   "palavra": "fone bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "23198845024",
+   "url": "https://shopee.com.br/product/1494273370/23198845024",
+   "nome": "Fone De Ouvido Aplicativo BE-167 Microfones E Bluetooth 5.4 Com Tela Recebe Mensagem …",
+   "nome_curto": "Fone bluetooth",
+   "preco": 69.99,
+   "preco_cheio": 169.99,
+   "desconto": 0.5882698982293076,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mmvr3cet4nb57a",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1494273370%2F23198845024",
+   "nota": 4.83,
+   "pop": 4476,
+   "beneficios": []
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-22",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "23293639304",
    "url": "https://shopee.com.br/product/1371911195/23293639304",
    "nome": "Basike fone sem fio bluetooth, fone de ouvido original melhor bluetooth Para…",
@@ -1842,28 +1862,6 @@
     "Tritura com apenas um toque",
     "Lâmina em aço inoxidável",
     "Com trava de segurança"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-09",
-  "palavra": "mop giratório",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Mop Limpeza Rodo Mágico Giratório Esfregão Balde Flat Flash Original Powermaid",
-   "nome_curto": "Rodo Mop Giratório",
-   "preco": 49.9,
-   "preco_cheio": 69.9,
-   "desconto": 0.28612303290414887,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ll138p27835ra8",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F445163047%2F16368136848",
-   "nota": 4.55,
-   "pop": 15249,
-   "beneficios": [
-    "Substitui vassoura e pano",
-    "Refil lavável na máquina",
-    "Rodo giratório 360 graus"
    ]
   }
  }
