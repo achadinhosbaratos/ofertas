@@ -5,6 +5,26 @@
   "palavra": "garrafa térmica",
   "metrica": "curtidas",
   "produto": {
+   "id": "20398948474",
+   "url": "https://shopee.com.br/product/534109767/20398948474",
+   "nome": "Garrafa Modus Térmica 1000ml Aço Inoxidável Com Alça Paracord Garrafa Térmica Café",
+   "nome_curto": "Garrafa térmica",
+   "preco": 79.99,
+   "preco_cheio": 169.0,
+   "desconto": 0.5266863905325444,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkburyp8mlts35",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F20398948474",
+   "nota": 4.94,
+   "pop": 20904,
+   "beneficios": []
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-23",
+  "palavra": "garrafa térmica",
+  "metrica": "curtidas",
+  "produto": {
    "id": "22194893250",
    "url": "https://shopee.com.br/product/1537828773/22194893250",
    "nome": "CIVAGO Fashion Garrafa Térmica Inox 770ml Revestimento Cerâmico com Canudo e Tampa…",
@@ -1842,28 +1862,6 @@
     "Três lâminas em aço inox",
     "Bateria recarregável via USB",
     "Recipiente transparente de 250ml"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-15",
-  "palavra": "mini processador",
-  "metrica": "curtidas",
-  "produto": {
-   "nome": "Mini Processador Manual De Alimentos De 170- 500ml Triturador Com 3 Lâminas Super…",
-   "nome_curto": "Mini processador manual",
-   "preco": 17.9,
-   "preco_cheio": 24.99,
-   "desconto": 0.28371348539415764,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mspl5vdybeh13a",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F8586074718",
-   "nota": 4.86,
-   "pop": 641,
-   "beneficios": [
-    "Economia de tempo no preparo",
-    "Três lâminas super resistentes",
-    "Muito simples e prático"
    ]
   }
  }
