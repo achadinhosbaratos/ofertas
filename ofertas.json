@@ -2,6 +2,30 @@
  {
   "tipo": "promo",
   "data": "2026-12-24",
+  "palavra": "luminária led",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "22993474522",
+   "url": "https://shopee.com.br/product/1137412789/22993474522",
+   "nome": "variação de 2 a 8 itens  Luminária Arandela Solar 6 8 e 10 LED Luz Branco Quente para…",
+   "nome_curto": "Arandela solar de parede",
+   "preco": 83.9,
+   "preco_cheio": 160.0,
+   "desconto": 0.47562499999999996,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbhj9rjvpvg8b6",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1137412789%2F22993474522",
+   "nota": 4.63,
+   "pop": 14501,
+   "beneficios": [
+    "Funciona com energia solar",
+    "Acende automaticamente ao anoitecer",
+    "Resistente à prova d'água"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-24",
   "palavra": "caixa de som bluetooth",
   "metrica": "curtidas",
   "produto": {
@@ -1840,30 +1864,6 @@
     "Até cinco horas de música",
     "Sensores sensíveis ao toque",
     "Estojo com LED indicador"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-16",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "23297550073",
-   "url": "https://shopee.com.br/product/1155571749/23297550073",
-   "nome": "H'maston Rs-51 Fone Sem Fio Bluetooth 5.3 Wireless Com Led 80mah 15h",
-   "nome_curto": "Fone Sem Fio H'maston",
-   "preco": 99.99,
-   "preco_cheio": 150.0,
-   "desconto": 0.33340000000000003,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvsmjs1xifqkef",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F23297550073",
-   "nota": 4.92,
-   "pop": 12449,
-   "beneficios": [
-    "Conexão Bluetooth sem atrasos",
-    "Chamadas com cancelamento de ruído",
-    "Bateria para quinze horas"
    ]
   }
  }
