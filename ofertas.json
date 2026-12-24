@@ -5,6 +5,30 @@
   "palavra": "luminária led",
   "metrica": "curtidas",
   "produto": {
+   "id": "58254342174",
+   "url": "https://shopee.com.br/product/979730489/58254342174",
+   "nome": "Ventilador de Teto LED  60W 80W 120W Lâmpada E27 Controle Remoto Bivolt Luminária ECO…",
+   "nome_curto": "Ventilador de teto LED",
+   "preco": 59.9,
+   "preco_cheio": 100.0,
+   "desconto": 0.401,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkb2fclforggfc",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F979730489%2F58254342174",
+   "nota": 4.83,
+   "pop": 8573,
+   "beneficios": [
+    "Encaixe prático em soquete E27",
+    "Três tonalidades de luz ajustáveis",
+    "Três velocidades com controle remoto"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-24",
+  "palavra": "luminária led",
+  "metrica": "curtidas",
+  "produto": {
    "id": "22993474522",
    "url": "https://shopee.com.br/product/1137412789/22993474522",
    "nome": "variação de 2 a 8 itens  Luminária Arandela Solar 6 8 e 10 LED Luz Branco Quente para…",
@@ -1841,30 +1865,6 @@
    "nota": 4.96,
    "pop": 26570,
    "beneficios": []
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-16",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "23693534125",
-   "url": "https://shopee.com.br/product/992612253/23693534125",
-   "nome": "Astgn X Basike fone bluetooth sem fio 2025 Novo  3/5  Bluetooth 5.3 Compativel  e Android",
-   "nome_curto": "Fone bluetooth sem fio",
-   "preco": 69.99,
-   "preco_cheio": 110.0,
-   "desconto": 0.3637272727272728,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mepdktdyss8z28",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F992612253%2F23693534125",
-   "nota": 4.88,
-   "pop": 11023,
-   "beneficios": [
-    "Até cinco horas de música",
-    "Sensores sensíveis ao toque",
-    "Estojo com LED indicador"
-   ]
   }
  }
 ]
