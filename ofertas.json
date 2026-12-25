@@ -2,6 +2,30 @@
  {
   "tipo": "promo",
   "data": "2026-12-25",
+  "palavra": "suporte celular",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "5277270488",
+   "url": "https://shopee.com.br/product/373745451/5277270488",
+   "nome": "suporte de celular para moto universal com carregador usb",
+   "nome_curto": "Suporte de celular universal",
+   "preco": 30.83,
+   "preco_cheio": 45.4,
+   "desconto": 0.32092511013215863,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rep3-m83i2haphcpuc0",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373745451%2F5277270488",
+   "nota": 4.81,
+   "pop": 1168,
+   "beneficios": [
+    "Segura o celular com firmeza",
+    "Carrega o celular na viagem",
+    "Instalação simples no espelho retrovisor"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-25",
   "palavra": "kit facas cozinha",
   "metrica": "curtidas",
   "produto": {
@@ -1848,26 +1872,6 @@
    "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1404215442%2F40573257922",
    "nota": 4.92,
    "pop": 46635,
-   "beneficios": []
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-17",
-  "palavra": "garrafa térmica",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "58251614514",
-   "url": "https://shopee.com.br/product/1224363395/58251614514",
-   "nome": "Belifou Glitter Garrafa Térmica Portátil De 800 Ml Com Isolamento Duplo Adequada Para…",
-   "nome_curto": "Garrafa térmica",
-   "preco": 36.5,
-   "preco_cheio": 93.98,
-   "desconto": 0.6116194935092574,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mouu57r72adhf3",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1224363395%2F58251614514",
-   "nota": 4.88,
-   "pop": 23994,
    "beneficios": []
   }
  }
