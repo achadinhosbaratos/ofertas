@@ -5,6 +5,30 @@
   "palavra": "fone bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "23297550073",
+   "url": "https://shopee.com.br/product/1155571749/23297550073",
+   "nome": "H'maston Rs-51 Fone Sem Fio Bluetooth 5.3 Wireless Com Led 80mah 15h",
+   "nome_curto": "Fone sem fio H'maston",
+   "preco": 99.99,
+   "preco_cheio": 150.0,
+   "desconto": 0.33340000000000003,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvsmjs1xifqkef",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F23297550073",
+   "nota": 4.92,
+   "pop": 12438,
+   "beneficios": [
+    "Bateria para quinze horas",
+    "Conexão estável até quinze metros",
+    "Cancelamento de ruído nas chamadas"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-26",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "23092951296",
    "url": "https://shopee.com.br/product/1114645438/23092951296",
    "nome": "Fones de ouvido Bluetooth 5.3 com cancelamento de ruído à prova d'água IPX5 da BETTDOW…",
@@ -1853,26 +1877,6 @@
     "Conexões Bluetooth, FM e USB",
     "Alça para prender na mochila"
    ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-18",
-  "palavra": "mop giratório",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "19399677851",
-   "url": "https://shopee.com.br/product/377074801/19399677851",
-   "nome": "Mop Giratório Limpeza Esfregão 360º Balde 16 Litros Cesto Aço Inox Cabo Longo 140cm Com…",
-   "nome_curto": "Mop giratório",
-   "preco": 69.9,
-   "preco_cheio": 149.9,
-   "desconto": 0.5336891260840559,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mr61ygpbev47cc",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F377074801%2F19399677851",
-   "nota": 4.83,
-   "pop": 4756,
-   "beneficios": []
   }
  }
 ]
