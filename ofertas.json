@@ -5,6 +5,26 @@
   "palavra": "fone bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "23298130852",
+   "url": "https://shopee.com.br/product/1371911195/23298130852",
+   "nome": "Basike Fone De Ouvido Bluetooth Sem Fio, bluetooth earphone original, fone de ouvido…",
+   "nome_curto": "Fone bluetooth",
+   "preco": 133.99,
+   "preco_cheio": 289.0,
+   "desconto": 0.5363667820069205,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8bt3q5krwnl03",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1371911195%2F23298130852",
+   "nota": 4.89,
+   "pop": 4436,
+   "beneficios": []
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-26",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "23297550073",
    "url": "https://shopee.com.br/product/1155571749/23297550073",
    "nome": "H'maston Rs-51 Fone Sem Fio Bluetooth 5.3 Wireless Com Led 80mah 15h",
@@ -1852,30 +1872,6 @@
     "Lâminas duplas em aço inox",
     "Acionamento por toque único",
     "Trava de segurança integrada"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-18",
-  "palavra": "caixa de som bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "23594337840",
-   "url": "https://shopee.com.br/product/1573953914/23594337840",
-   "nome": "Inova Caixa de som Bluetooth portátil go5 com alça ao ar livre, FM, USB, TWS, 5W - para…",
-   "nome_curto": "Caixa de som Bluetooth portátil",
-   "preco": 79.0,
-   "preco_cheio": 199.0,
-   "desconto": 0.6030150753768844,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mrb87v7euyh04a",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F23594337840",
-   "nota": 4.92,
-   "pop": 3492,
-   "beneficios": [
-    "Resistente a água e poeira",
-    "Conexões Bluetooth, FM e USB",
-    "Alça para prender na mochila"
    ]
   }
  }
