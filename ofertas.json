@@ -1,6 +1,26 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-26",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "23092951296",
+   "url": "https://shopee.com.br/product/1114645438/23092951296",
+   "nome": "Fones de ouvido Bluetooth 5.3 com cancelamento de ruído à prova d'água IPX5 da BETTDOW…",
+   "nome_curto": "Fone bluetooth",
+   "preco": 39.0,
+   "preco_cheio": 80.0,
+   "desconto": 0.5125,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv5t7hdbdzmle6",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1114645438%2F23092951296",
+   "nota": 4.86,
+   "pop": 29184,
+   "beneficios": []
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-25",
   "palavra": "suporte celular",
   "metrica": "curtidas",
@@ -1853,30 +1873,6 @@
    "nota": 4.83,
    "pop": 4756,
    "beneficios": []
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-18",
-  "palavra": "caixa de som bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "56407281995",
-   "url": "https://shopee.com.br/product/328179142/56407281995",
-   "nome": "Caixa De Som Bluetooth TWS Resistente Água Portátil Com Alça Radio Fm P2 MP3 USB SD…",
-   "nome_curto": "Caixa de som Bluetooth",
-   "preco": 104.35,
-   "preco_cheio": 225.53,
-   "desconto": 0.5373121092537578,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mlwc1xnxlddz4b",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328179142%2F56407281995",
-   "nota": 5.0,
-   "pop": 31,
-   "beneficios": [
-    "Potência de 12W RMS",
-    "Tecnologia TWS para duas caixas",
-    "Resistente à água e portátil"
-   ]
   }
  }
 ]
