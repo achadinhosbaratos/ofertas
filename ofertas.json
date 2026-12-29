@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-29",
+  "palavra": "mini processador",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "8586074718",
+   "url": "https://shopee.com.br/product/408128510/8586074718",
+   "nome": "Mini Processador Manual De Alimentos De 170- 500ml Triturador Com 3 Lâminas Super…",
+   "nome_curto": "Mini processador manual",
+   "preco": 17.9,
+   "preco_cheio": 24.99,
+   "desconto": 0.28371348539415764,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mspl5vdybeh13a",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F8586074718",
+   "nota": 4.86,
+   "pop": 660,
+   "beneficios": [
+    "Três lâminas em aço inox",
+    "Pica legumes, carnes e frutas",
+    "Economiza tempo no preparo"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-28",
   "palavra": "caixa de som bluetooth",
   "metrica": "curtidas",
@@ -1848,30 +1872,6 @@
     "Mantém gelado por 24 horas",
     "Isolamento a vácuo em inox",
     "Design à prova de vazamentos"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-21",
-  "palavra": "garrafa térmica",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "51500796813",
-   "url": "https://shopee.com.br/product/534109767/51500796813",
-   "nome": "Garrafa Modus 1l Térmica Esportiva De Aço Inoxidável Com Isolamento A Vácuo",
-   "nome_curto": "Garrafa térmica de inox",
-   "preco": 79.99,
-   "preco_cheio": 179.98,
-   "desconto": 0.555561729081009,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbw56mhvr4389",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F51500796813",
-   "nota": 4.95,
-   "pop": 18268,
-   "beneficios": [
-    "Bebida fria por 24 horas",
-    "Bebida quente por 12 horas",
-    "Capacidade de um litro"
    ]
   }
  }
