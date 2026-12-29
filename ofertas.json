@@ -5,6 +5,30 @@
   "palavra": "caixa de som bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "58255105047",
+   "url": "https://shopee.com.br/product/1573953914/58255105047",
+   "nome": "Inova Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 FM RAD-12707",
+   "nome_curto": "Caixinha de som Bluetooth",
+   "preco": 99.99,
+   "preco_cheio": 189.0,
+   "desconto": 0.470952380952381,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zty-ml4achdenmki2d",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F58255105047",
+   "nota": 4.93,
+   "pop": 928,
+   "beneficios": [
+    "Resistente a respingos de água",
+    "Iluminação em LED RGB",
+    "Entrada USB e rádio FM"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-28",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "23792915858",
    "url": "https://shopee.com.br/product/1182069552/23792915858",
    "nome": "Caixa de Som Bluetooth Portátil i2GO 12W Potente 3 Angle Sound Resistente à Água Sem Fio",
@@ -1848,30 +1872,6 @@
     "Bebida fria por 24 horas",
     "Bebida quente por 12 horas",
     "Capacidade de um litro"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-20",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "22992881970",
-   "url": "https://shopee.com.br/product/1155571749/22992881970",
-   "nome": "H'maston Rs-27 Fone De Ouvido Bluetooth 5.3 Sem Fio Fone Tws Duplo Com Microfone Luz Led…",
-   "nome_curto": "Fone Bluetooth sem fio",
-   "preco": 42.99,
-   "preco_cheio": 69.99,
-   "desconto": 0.38576939562794677,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-luj1m76u8yg07d",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F22992881970",
-   "nota": 4.83,
-   "pop": 29023,
-   "beneficios": [
-    "Cancelamento de ruído inteligente",
-    "Bateria para sete horas",
-    "Conexão estável até 15 metros"
    ]
   }
  }
