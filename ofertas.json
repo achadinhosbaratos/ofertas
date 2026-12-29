@@ -2,6 +2,30 @@
  {
   "tipo": "promo",
   "data": "2026-12-28",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "23792915858",
+   "url": "https://shopee.com.br/product/1182069552/23792915858",
+   "nome": "Caixa de Som Bluetooth Portátil i2GO 12W Potente 3 Angle Sound Resistente à Água Sem Fio",
+   "nome_curto": "Caixa de som Bluetooth i2GO",
+   "preco": 94.63,
+   "preco_cheio": 249.9,
+   "desconto": 0.621328531412565,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcdr-lt6r6pan9xls28",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1182069552%2F23792915858",
+   "nota": 4.92,
+   "pop": 1113,
+   "beneficios": [
+    "Resistente a respingos IPX4",
+    "Bateria de até dez horas",
+    "Graves potentes com tecnologia Bass+"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-28",
   "palavra": "mop giratório",
   "metrica": "curtidas",
   "produto": {
@@ -1848,30 +1872,6 @@
     "Cancelamento de ruído inteligente",
     "Bateria para sete horas",
     "Conexão estável até 15 metros"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-20",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "21099245278",
-   "url": "https://shopee.com.br/product/1155571749/21099245278",
-   "nome": "H'maston  Rs-32 Fone De Ouvido Bluetooth 5.3 Tws Com Luz Led E Ipx5",
-   "nome_curto": "Fone Bluetooth H'maston",
-   "preco": 62.99,
-   "preco_cheio": 129.0,
-   "desconto": 0.5117054263565891,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwgn5z65q4k2e6",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F21099245278",
-   "nota": 4.83,
-   "pop": 9870,
-   "beneficios": [
-    "Proteção IPX5 contra suor",
-    "Controle prático por toque",
-    "Conexão Bluetooth 5.3"
    ]
   }
  }
