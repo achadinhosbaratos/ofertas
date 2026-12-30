@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2026-12-30",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "58251459940",
+   "url": "https://shopee.com.br/product/1573953914/58251459940",
+   "nome": "INOVA Fone de Ouvido Bluetooth Sem Fio Aberto Esportivo com Gancho 38h Bateria Display…",
+   "nome_curto": "Fone Bluetooth esportivo Inova",
+   "preco": 79.98,
+   "preco_cheio": 159.0,
+   "desconto": 0.4969811320754717,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhu8v3okfmkif7",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F58251459940",
+   "nota": 4.92,
+   "pop": 10946,
+   "beneficios": [
+    "Gancho ergonômico que não cai",
+    "Resistente a água IPX5",
+    "Display LED de bateria"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2026-12-29",
   "palavra": "kit facas cozinha",
   "metrica": "curtidas",
@@ -1844,30 +1868,6 @@
     "Resistente à água e portátil",
     "Efeito de luz LED RGB",
     "Bateria de até sete horas"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-22",
-  "palavra": "caixa de som bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "22993000225",
-   "url": "https://shopee.com.br/product/1155571749/22993000225",
-   "nome": "H'maston AM-24 Caixa De Som Bluetooth 5.0 Portátil Com Luz Rgb E Microfone",
-   "nome_curto": "Caixa de som H'maston",
-   "preco": 39.99,
-   "preco_cheio": 79.0,
-   "desconto": 0.4937974683544304,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv2zbdbipfahe5",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F22993000225",
-   "nota": 4.85,
-   "pop": 4652,
-   "beneficios": [
-    "Bluetooth 5.0 de alta velocidade",
-    "Luzes RGB dinâmicas",
-    "Resistente a respingos d'água"
    ]
   }
  }
