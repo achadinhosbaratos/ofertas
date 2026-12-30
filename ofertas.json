@@ -5,6 +5,30 @@
   "palavra": "fone bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "20697973429",
+   "url": "https://shopee.com.br/product/1155571749/20697973429",
+   "nome": "H'maston SN15 Fone de ouvido Bluetooth sem fio montado na cabeça",
+   "nome_curto": "Headphone Bluetooth H'Maston",
+   "preco": 99.99,
+   "preco_cheio": 200.0,
+   "desconto": 0.5000500000000001,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1dkn8cdgqcg1f",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F20697973429",
+   "nota": 4.89,
+   "pop": 3982,
+   "beneficios": [
+    "Cancelamento de ruído integrado",
+    "Almofadas acolchoadas e confortáveis",
+    "Conexão Bluetooth sem fio"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-30",
+  "palavra": "fone bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "58251459940",
    "url": "https://shopee.com.br/product/1573953914/58251459940",
    "nome": "INOVA Fone de Ouvido Bluetooth Sem Fio Aberto Esportivo com Gancho 38h Bateria Display…",
@@ -1844,30 +1868,6 @@
     "Graves poderosos com tecnologia Bass",
     "Resistente a respingos IPX4",
     "Bateria de até 10 horas"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-22",
-  "palavra": "caixa de som bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "23199022659",
-   "url": "https://shopee.com.br/product/1573953914/23199022659",
-   "nome": "INOVA Caixa De Som Go 4 Pro Bluetooth Portátil À Prova D 'Água Com Bateria Esportiva…",
-   "nome_curto": "Caixa de som portátil",
-   "preco": 74.9,
-   "preco_cheio": 199.0,
-   "desconto": 0.6236180904522612,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfuq0km8kkcna2",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F23199022659",
-   "nota": 4.91,
-   "pop": 807,
-   "beneficios": [
-    "Resistente à água e portátil",
-    "Efeito de luz LED RGB",
-    "Bateria de até sete horas"
    ]
   }
  }
