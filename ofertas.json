@@ -5,6 +5,30 @@
   "palavra": "garrafa térmica",
   "metrica": "curtidas",
   "produto": {
+   "id": "23193279340",
+   "url": "https://shopee.com.br/product/1338070754/23193279340",
+   "nome": "Garrafa Térmica Gocase Urban Aço Inoxidável - 500ml",
+   "nome_curto": "Garrafa Térmica Gocase Urban",
+   "preco": 85.4,
+   "preco_cheio": 139.9,
+   "desconto": 0.3895639742673338,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6ar6ywffgn4a",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1338070754%2F23193279340",
+   "nota": 4.96,
+   "pop": 7506,
+   "beneficios": [
+    "Gelada por até 24 horas",
+    "Quente por até 12 horas",
+    "Tampa à prova de vazamentos"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-31",
+  "palavra": "garrafa térmica",
+  "metrica": "curtidas",
+  "produto": {
    "id": "23392925958",
    "url": "https://shopee.com.br/product/534109767/23392925958",
    "nome": "MODUS Garrafa Térmica  2,4 Litros Quente Frio Com Aço Inoxidável Isolamento Térmico",
@@ -1840,30 +1864,6 @@
     "Revestimento cerâmico preserva o sabor",
     "Mantém bebidas quentes ou frias",
     "Vedação total contra vazamentos"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-24",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "18397797743",
-   "url": "https://shopee.com.br/product/1155571749/18397797743",
-   "nome": "H'maston RS-52 Bluetooth 5.3 Fone De Ouvido Sem Fio Esportivo De Longa Espera Com Luz…",
-   "nome_curto": "Fone bluetooth esportivo",
-   "preco": 99.99,
-   "preco_cheio": 169.0,
-   "desconto": 0.4083431952662723,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyvpqvgpsyolfd",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F18397797743",
-   "nota": 4.92,
-   "pop": 3002,
-   "beneficios": [
-    "Bluetooth 5.3 sem atraso",
-    "Resistente a água e suor",
-    "Display LED de bateria"
    ]
   }
  }
