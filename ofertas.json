@@ -5,6 +5,30 @@
   "palavra": "garrafa térmica",
   "metrica": "curtidas",
   "produto": {
+   "id": "23392925958",
+   "url": "https://shopee.com.br/product/534109767/23392925958",
+   "nome": "MODUS Garrafa Térmica  2,4 Litros Quente Frio Com Aço Inoxidável Isolamento Térmico",
+   "nome_curto": "Garrafa térmica MODUS",
+   "preco": 149.69,
+   "preco_cheio": 349.0,
+   "desconto": 0.5710888252148998,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkaoat7yrv28ee",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F23392925958",
+   "nota": 4.95,
+   "pop": 24042,
+   "beneficios": [
+    "Mantém temperatura por doze horas",
+    "Tampa que funciona como copo",
+    "Alça dobrável fácil de levar"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2026-12-31",
+  "palavra": "garrafa térmica",
+  "metrica": "curtidas",
+  "produto": {
    "id": "40573257922",
    "url": "https://shopee.com.br/product/1404215442/40573257922",
    "nome": "Garrafa Térmica Zaya Tuut 1L Canelada Design Sofisticado, Mantém Bebidas Quentes E…",
@@ -1840,30 +1864,6 @@
     "Bluetooth 5.3 sem atraso",
     "Resistente a água e suor",
     "Display LED de bateria"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-23",
-  "palavra": "suporte celular",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "5277270488",
-   "url": "https://shopee.com.br/product/373745451/5277270488",
-   "nome": "suporte de celular para moto universal com carregador usb",
-   "nome_curto": "Suporte de celular para moto",
-   "preco": 30.83,
-   "preco_cheio": 45.4,
-   "desconto": 0.32092511013215863,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rep3-m83i2haphcpuc0",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373745451%2F5277270488",
-   "nota": 4.81,
-   "pop": 1165,
-   "beneficios": [
-    "Fixação estável no retrovisor",
-    "Carregamento USB integrado de 5V",
-    "Para celulares até 6 polegadas"
    ]
   }
  }
