@@ -5,6 +5,30 @@
   "palavra": "caixa de som bluetooth",
   "metrica": "curtidas",
   "produto": {
+   "id": "48200842040",
+   "url": "https://shopee.com.br/product/373745451/48200842040",
+   "nome": "Caixa de Som Bluetooth 2.1 Subwoofer RGB 18W USB AUX FM Gamer Grasep D-GP302 BT",
+   "nome_curto": "Caixa de som gamer Grasep",
+   "preco": 146.9,
+   "preco_cheio": 185.0,
+   "desconto": 0.20594594594594595,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvv-mifwigjlpgch94",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373745451%2F48200842040",
+   "nota": 4.57,
+   "pop": 113,
+   "beneficios": [
+    "Subwoofer com graves intensos",
+    "Iluminação RGB dinâmica",
+    "Conexão Bluetooth, USB e auxiliar"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2027-01-01",
+  "palavra": "caixa de som bluetooth",
+  "metrica": "curtidas",
+  "produto": {
    "id": "22993000225",
    "url": "https://shopee.com.br/product/1155571749/22993000225",
    "nome": "H'maston AM-24 Caixa De Som Bluetooth 5.0 Portátil Com Luz Rgb E Microfone",
@@ -1840,30 +1864,6 @@
     "Mantém bebidas quentes e frias",
     "Abre com um clique",
     "Design canelado com detalhes dourados"
-   ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-24",
-  "palavra": "fone bluetooth",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "22997373398",
-   "url": "https://shopee.com.br/product/1155571749/22997373398",
-   "nome": "H'maston  RS-30 Fone de Ouvido Sem fio Gamer Bluetooth 5.3 com Microphone e Luz Redução…",
-   "nome_curto": "Fone Gamer Sem Fio",
-   "preco": 59.99,
-   "preco_cheio": 89.99,
-   "desconto": 0.333370374486054,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwflmagkz7p1fa",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1155571749%2F22997373398",
-   "nota": 4.79,
-   "pop": 32531,
-   "beneficios": [
-    "Latência baixa de 0,06s",
-    "Redução de ruído para chamadas",
-    "Conexão Bluetooth 5.3 rápida"
    ]
   }
  }
