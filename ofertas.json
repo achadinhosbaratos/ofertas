@@ -1,6 +1,30 @@
 [
  {
   "tipo": "promo",
+  "data": "2027-01-02",
+  "palavra": "mini processador",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "20975432830",
+   "url": "https://shopee.com.br/product/811879342/20975432830",
+   "nome": "Mini Processador de Alimentos Britânia 360ml Função Pulsar 2P",
+   "nome_curto": "Mini Processador Britânia",
+   "preco": 94.9,
+   "preco_cheio": 169.9,
+   "desconto": 0.44143613890523836,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mw7bnrw0z7db05",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811879342%2F20975432830",
+   "nota": 4.82,
+   "pop": 27599,
+   "beneficios": [
+    "Tritura em apenas um toque",
+    "Lâmina em aço inoxidável resistente",
+    "Trava de segurança integrada"
+   ]
+  }
+ },
+ {
+  "tipo": "promo",
   "data": "2027-01-01",
   "palavra": "luminária led",
   "metrica": "curtidas",
@@ -1841,26 +1865,6 @@
     "Tampa à prova de vazamentos",
     "Abertura larga para colocar gelo"
    ]
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-25",
-  "palavra": "garrafa térmica",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "23792061097",
-   "url": "https://shopee.com.br/product/534109767/23792061097",
-   "nome": "MODUS Garrafa Térmica Isolada a Vácuo De Inox 1700ml Grande Capacidade",
-   "nome_curto": "Garrafa térmica",
-   "preco": 79.99,
-   "preco_cheio": 289.0,
-   "desconto": 0.7232179930795848,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkapa90psf0geb",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F23792061097",
-   "nota": 4.96,
-   "pop": 28319,
-   "beneficios": []
   }
  }
 ]
