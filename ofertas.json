@@ -2,6 +2,26 @@
  {
   "tipo": "promo",
   "data": "2027-01-01",
+  "palavra": "luminária led",
+  "metrica": "curtidas",
+  "produto": {
+   "id": "21498036993",
+   "url": "https://shopee.com.br/product/979730489/21498036993",
+   "nome": "Luminária Spot Led 8W Arandela Cabeceira Luz de Parede 3 Tons de Luz Recarregável USB",
+   "nome_curto": "Luminária led",
+   "preco": 38.9,
+   "preco_cheio": 84.0,
+   "desconto": 0.536904761904762,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6sfny4gak3r92",
+   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F979730489%2F21498036993",
+   "nota": 4.88,
+   "pop": 21984,
+   "beneficios": []
+  }
+ },
+ {
+  "tipo": "promo",
+  "data": "2027-01-01",
   "palavra": "caixa de som bluetooth",
   "metrica": "curtidas",
   "produto": {
@@ -1841,30 +1861,6 @@
    "nota": 4.96,
    "pop": 28319,
    "beneficios": []
-  }
- },
- {
-  "tipo": "promo",
-  "data": "2026-11-25",
-  "palavra": "garrafa térmica",
-  "metrica": "curtidas",
-  "produto": {
-   "id": "43973266695",
-   "url": "https://shopee.com.br/product/1404215442/43973266695",
-   "nome": "Garrafa Térmica Zaya Tuut 1L  Canelada Design Sofisticado, Mantém Bebidas Quentes E…",
-   "nome_curto": "Garrafa Térmica Zaya",
-   "preco": 99.99,
-   "preco_cheio": 200.0,
-   "desconto": 0.5000500000000001,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvg-mmt78loqp9tvc4",
-   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1404215442%2F43973266695",
-   "nota": 4.94,
-   "pop": 41735,
-   "beneficios": [
-    "Mantém bebidas quentes e frias",
-    "Abre com um clique",
-    "Design canelado com detalhes dourados"
-   ]
   }
  }
 ]
